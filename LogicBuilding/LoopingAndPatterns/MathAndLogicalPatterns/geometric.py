@@ -6,4 +6,4 @@ n = int(input("Enter number of terms: "))
 
 for i in range(n):
     print(a, end=" ")
-    a+=r
+    a+=r  
