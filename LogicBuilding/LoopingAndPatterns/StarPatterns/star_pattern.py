@@ -70,3 +70,37 @@ Output (n = 5):
 ******
 ********
 """
+
+
+# 6 - Print Stars in Odd Numbers (1, 3, 5, 7, 9)
+# for i in range(n):
+#     for j in range(2*i+1):
+#         print("*", end="")
+#     print()
+"""
+Output (n = 5):
+*
+***
+*****
+*******
+*********
+"""
+
+
+# 7 - Print a Centered Pyramid of Stars
+# for i in range(n):
+#     for j in range(n-i-1):
+#         print(" ", end="")
+#     for k in range(2*i+1):
+#         print("*", end="")
+#     print()
+"""
+Output (n = 5):
+    *
+   ***
+  *****
+ *******
+*********
+"""
+
+
