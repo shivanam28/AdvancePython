@@ -1,3 +1,5 @@
+n = int(input("Enter the number of Rows: "))
+
 # 8 - Print Stars and Spaces Alternating (Stars and Blank Spaces 'b')
 # for i in range(n):
 #     for j in range(n - i - 1):
