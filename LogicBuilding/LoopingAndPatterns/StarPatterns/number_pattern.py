@@ -117,3 +117,50 @@ Output (n = 5):
 0 1 0 1 
 1 0 1 0 1 
 """
+
+# 21 - Centered Palindromic Number Pyramid (Ascending then Descending)
+# for i in range(n):
+#     for j in range(n-i-1):
+#         print(" ", end="")
+# 
+#     count = 1
+#     for k in range(i+1):
+#         print(count, end="")
+#         count+=1
+# 
+#     count-=1
+#     for l in range(i):
+#         count-=1
+#         print(count, end="")
+#     print()
+"""
+Output (n = 5):
+    1
+   121
+  12321
+ 1234321
+123454321
+"""
+
+
+# 25 - Centered Palindromic Number Pyramid (Descending from n then Ascending)
+# for i in range(n):
+#     for j in range(n-i-1):
+#         print(" ", end="")
+#     count = n
+#     for k in range(i+1):
+#         print(count, end="")
+#         count-=1
+#     count+=1
+#     for l in range(i):
+#         count+=1
+#         print(count, end="")
+#     print()
+"""
+Output (n = 5):
+    5
+   545
+  54345
+ 5432345
+543212345
+"""

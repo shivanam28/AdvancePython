@@ -103,4 +103,81 @@ Output (n = 5):
 *********
 """
 
+# 22 - Half Diamond Star Pattern (Peak Row Printed Once)
+# rows = 2*n -1
+# for i in range(rows):
+#     if i < n:
+#         for j in range(i+1):
+#             print("*", end="")
+#         print()
+#     else:
+#         for k in range(rows-i):
+#             print("*", end="")
+#         print()
+"""
+Output (n = 5):
+*
+**
+***
+****
+*****
+****
+***
+**
+*
+"""
 
+
+# 23 - Mirrored Half Diamond Star Pattern (Peak Row Repeated Twice)
+# rows = 2*n
+# for i in range(rows):
+#     if i < n:
+#         for j in range(i+1):
+#             print("*", end="")
+#         print()
+#     else:
+#         for k in range(rows-i):
+#             print("*", end="")
+#         print()
+"""
+Output (n = 5):
+*
+**
+***
+****
+*****
+*****
+****
+***
+**
+*
+"""
+
+
+# 24 - Full Diamond Star Pattern
+# rows = 2*n -1
+# for i in range(rows):
+#     if i<n:
+#         for j in range(n-i-1):
+#             print(" ", end="")
+#         for k in range(2*i+1):
+#             print("*", end="")
+#         print()
+#     else:
+#         for j in range(i-n+1):
+#             print(" ", end="")
+#         for k in range(2*(rows-1-i)+1):
+#             print("*", end="")
+#         print()
+"""
+Output (n = 5):
+    *
+   ***
+  *****
+ *******
+*********
+ *******
+  *****
+   ***
+    *
+"""
