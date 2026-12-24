@@ -1,0 +1,1 @@
+arr = [0 if i<0 else i for i in arr]
